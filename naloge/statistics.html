@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script src="main.js"></script>
+    <style>
+        h1 {
+            color: rgb(205, 215, 242);
+            font-size: 120px;
+        }
+
+        .button {
+            border: 3px solid rgb(149, 177, 255);
+            color: rgb(255, 255, 255);
+            padding: 10px 30px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size:  24px;
+            margin: 4px 2px;
+            cursor: pointer;
+            background-color: rgb(179, 199, 255);
+        }
+        
+        .button:hover {
+            background-color: rgb(232, 238, 255); /* background */
+            color: rgb(255, 255, 255); /* text */
+            transform: scale(1.009); /* size */
+        }
+        
+        body {
+            background-color: rgb(230, 236, 255);
+        }
+        
+        th {
+            background-color: #393154;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 20px;
+            text-align: center;
+        }
+
+
+    </style>
+</head>
+<body onload="showthebest()">
+    <button type="button" class="button" onclick="location.href='index.html'">Back</button>
+    <center>
+        <h1>statistics</h1>
+        <h2>RECORD:</h2>
+        <h2 id="h2"></h2>
+        <table border="1" id="resultsTable">
+            <thead>
+            <tr>
+                <th>Place</th>
+                <th>Time</th>
+            </tr>
+            </thead>
+            <tbody id="resultsBody">
+                <tr>
+
+                </tr>
+            </tbody>
+        </table>
+        <button type="button" class="button" onclick="reset(results)">Reset</button>
+    </center>
+
+    <script>
+        writeresults()
+    </script>
+</body>
+</html>
+
+
+
+
+<!--<table class="leaderboard">
+    <tr>
+        <td>1</td>
+        <td>3</td>
+    </tr>
+    <tr></tr>
+</table>
